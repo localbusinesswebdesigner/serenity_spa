@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="google-site-verification" content="h1X4Yk1bG3jv5Hk2rX1K5c3yZ6Jt8F7G8H9I0J1K2L3M4N5O6P7Q8R9S0T1U2V3W4X5Y6Z7" />
+  <meta name="keywords" content="Serenity Spa, Midrand Spa, Tembisa Spa, Massages, Facials, Wellness Treatments, Beauty Therapy, Relaxation, Skin Care, Manicure, Pedicure, Body Treatments, Spa Services, Holistic Health, Spa Packages, Aromatherapy, Deep Tissue Massage, Swedish Massage, Couples Massage, Spa Deals, Spa Offers" />
+  <meta name="author" content="LocalBusinessWebDesign" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <meta name="yandex" content="index, follow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7 days">
+  <title>Serenity Spa | Midrand · Tembisa</title>
+  <meta name="description" content="Serenity Spa in Midrand Tembisa — professional massages, facials, and wellness treatments to relax your body and mind." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #c59d5f;      /* Gold accent */
+      --primary-dark: #b6894c;
+      --dark: #1a1a1a;
+      --light: #f9f9f9;
+      --muted: #777;
+      --radius: 12px;
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      --transition: all 0.3s ease;
+      font-family: "Poppins", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: white;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      transition: var(--transition);
+    }
+
+    header.scrolled {
+      padding: 0.7rem 2rem;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    nav a {
+      margin: 0 0.8rem;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--primary);
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: var(--primary);
+      transition: var(--transition);
+    }
+
+    nav a:hover::after, nav a.active::after {
+      width: 100%;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--dark);
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8TSB0U2Vgj9VlVeUPwIDLaYRj3ZBgXsYQLA&s') center/cover;
+      color: white;
+      text-align: center;
+      min-height: 80vh;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 1s ease;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 1rem auto 2rem;
+      font-size: 1.1rem;
+      animation: fadeInUp 1s ease 0.2s both;
+    }
+
+    .hero button {
+      background: var(--primary);
+      border: none;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      animation: fadeInUp 1s ease 0.4s both;
+    }
+
+    .hero button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 5rem 2rem;
+      background: white;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      grid-column: 1 / -1;
+    }
+
+    .section-title h2 {
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .service {
+      background: var(--light);
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      text-align: center;
+      transition: var(--transition);
+      overflow: hidden;
+    }
+
+    .service:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .service-img {
+      width: 100%;
+      height: 200px;
+      border-radius: var(--radius);
+      object-fit: cover;
+      transition: var(--transition);
+    }
+
+    .service:hover .service-img {
+      transform: scale(1.05);
+    }
+
+    .service h3 {
+      margin-top: 1.5rem;
+      color: var(--primary);
+      font-size: 1.3rem;
+    }
+
+    .service p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0.8rem;
+    }
+
+    .service-price {
+      color: var(--primary);
+      font-weight: 600;
+      margin-top: 0.5rem;
+    }
+
+    /* About */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 5rem 2rem;
+      gap: 3rem;
+      background: var(--light);
+    }
+
+    .about-img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .about-img:hover {
+      transform: scale(1.02);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-text h2 {
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .about-text p {
+      margin-bottom: 1.5rem;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .feature i {
+      color: var(--primary);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 5rem 2rem;
+      background: white;
+      text-align: center;
+    }
+
+    .testimonial-container {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .testimonial {
+      background: var(--light);
+      padding: 2rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin: 1rem;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+    }
+
+    .testimonial.active {
+      opacity: 1;
+      position: relative;
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-author {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .testimonial-nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .testimonial-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ddd;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .testimonial-dot.active {
+      background: var(--primary);
+    }
+
+    /* Contact */
+    .contact {
+      padding: 5rem 2rem;
+      background: var(--light);
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0 3rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .contact-item i {
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .form-group input {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    input, textarea, select {
+      padding: 0.8rem;
+      border-radius: var(--radius);
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      width: 100%;
+      transition: var(--transition);
+      font-family: "Poppins", sans-serif;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(197, 157, 95, 0.2);
+    }
+
+    button.submit {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: var(--transition);
+      font-family: "Poppins", sans-serif;
+    }
+
+    button.submit:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .footer-logo {
+      font-size: 1.5rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .social-links a {
+      color: white;
+      font-size: 1.2rem;
+      transition: var(--transition);
+    }
+
+    .social-links a:hover {
+      color: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .copyright {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      width: 100%;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Back to top button */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--primary);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      z-index: 99;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+    }
+
+    /* Mobile styles */
+    @media (max-width: 768px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background: white;
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        transition: var(--transition);
+        z-index: 1000;
+      }
+
+      nav.active {
+        right: 0;
+      }
+
+      nav a {
+        margin: 1rem 0;
+        font-size: 1.1rem;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header id="header">
+    <h1>Serenity Spa</h1>
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+      <i class="fas fa-bars"></i>
+    </button>
+    <nav id="nav">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Relax. Refresh. Renew.</h2>
+      <p>Welcome to Serenity Spa in Midrand · Tembisa — where your body and mind find harmony through massage, facials, and beauty therapy.</p>
+      <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book an Appointment</button>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Indulge in our range of premium treatments designed to rejuvenate your body and mind</p>
+    </div>
+    
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=60" alt="Massage" class="service-img" />
+      <h3>Full Body Massage</h3>
+      <p>Ease tension and relieve stress with our signature Swedish or deep tissue massage.</p>
+      <div class="service-price">From R350</div>
+    </div>
+    
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?auto=format&fit=crop&w=900&q=60" alt="Facial" class="service-img" />
+      <h3>Facials</h3>
+      <p>Revitalize your skin with our cleansing and hydrating facial treatments for all skin types.</p>
+      <div class="service-price">From R280</div>
+    </div>
+    
+    <div class="service">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz5LZ9-KNfiDKqtzuIG9IEe8u95Mamt0VTJw&s" alt="Manicure Pedicure" class="service-img" />
+      <h3>Manicure & Pedicure</h3>
+      <p>Pamper your hands and feet with nourishing care and flawless polish.</p>
+      <div class="service-price">From R220</div>
+    </div>
+    
+    <div class="service">
+      <img src="data:image/jpeg;base64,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" alt="Aromatherapy" class="service-img" />
+      <h3>Aromatherapy</h3>
+      <p>Enhance your mood and wellbeing with our carefully selected essential oil blends.</p>
+      <div class="service-price">From R320</div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Spa interior" class="about-img" />
+    <div class="about-text">
+      <h2>About Serenity Spa</h2>
+      <p>Located in the heart of Midrand · Tembisa, Serenity Spa is your go-to destination for total relaxation. Our certified therapists use natural products and soothing techniques to restore your inner balance.</p>
+      <p>Whether you're here for a quick treatment or a full spa day, we'll make sure you leave refreshed and renewed.</p>
+      
+      <div class="features">
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Certified Therapists</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Natural Products</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Customized Treatments</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Relaxing Ambiance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="section-title">
+      <h2>What Our Clients Say</h2>
+      <p>Don't just take our word for it - hear from our satisfied customers</p>
+    </div>
+    
+    <div class="testimonial-container">
+      <div class="testimonial active">
+        <div class="testimonial-text">
+          "The best massage I've ever had! The therapists are incredibly skilled and the atmosphere is so peaceful. I'll definitely be back."
+        </div>
+        <div class="testimonial-author">- Sarah M.</div>
+      </div>
+      
+      <div class="testimonial">
+        <div class="testimonial-text">
+          "I treated myself to a facial and manicure for my birthday. The staff made me feel so special and the results were amazing!"
+        </div>
+        <div class="testimonial-author">- Thandi N.</div>
+      </div>
+      
+      <div class="testimonial">
+        <div class="testimonial-text">
+          "As a busy professional, I need regular stress relief. Serenity Spa is my sanctuary. Their aromatherapy sessions are transformative."
+        </div>
+        <div class="testimonial-author">- James K.</div>
+      </div>
+    </div>
+    
+    <div class="testimonial-nav">
+      <div class="testimonial-dot active" data-index="0"></div>
+      <div class="testimonial-dot" data-index="1"></div>
+      <div class="testimonial-dot" data-index="2"></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Book an Appointment</h2>
+    <p>Complete the form below or get in touch with us directly</p>
+    
+    <div class="contact-info">
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <span>+27 76 000 0000</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@serenityspa.co.za</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Midrand · Tembisa</span>
+      </div>
+    </div>
+
+    <form onsubmit="return handleForm(event)">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+      </div>
+      <input type="email" id="email" placeholder="Email Address" required />
+      <select id="service" required>
+        <option value="" disabled selected>Select a Service</option>
+        <option value="massage">Full Body Massage</option>
+        <option value="facial">Facial Treatment</option>
+        <option value="manicure">Manicure & Pedicure</option>
+        <option value="aromatherapy">Aromatherapy</option>
+        <option value="other">Other</option>
+      </select>
+      <input type="date" id="date" required />
+      <textarea id="message" placeholder="Additional notes or special requests" rows="4"></textarea>
+      <button class="submit" type="submit">Send Booking Request</button>
+      <p id="form-feedback" style="color: var(--muted); font-size: 0.9rem;"></p>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">Serenity Spa</div>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+      <div class="copyright">
+        © 2025 Serenity Spa · Midrand · Tembisa — Designed by <a href="https://github.com/localbusinesswebdesigner">LocalBusinessWebDesign</a> 🌿
+      </div>
+    </div>
+  </footer>
+
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const nav = document.getElementById('nav');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+    
+    // Close mobile menu when clicking on a link
+    const navLinks = document.querySelectorAll('.nav-link');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('active');
+      });
+    });
+    
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+    
+    // Testimonial slider
+    const testimonials = document.querySelectorAll('.testimonial');
+    const dots = document.querySelectorAll('.testimonial-dot');
+    let currentTestimonial = 0;
+    
+    function showTestimonial(index) {
+      testimonials.forEach(testimonial => {
+        testimonial.classList.remove('active');
+      });
+      
+      dots.forEach(dot => {
+        dot.classList.remove('active');
+      });
+      
+      testimonials[index].classList.add('active');
+      dots[index].classList.add('active');
+      currentTestimonial = index;
+    }
+    
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        showTestimonial(index);
+      });
+    });
+    
+    // Auto-rotate testimonials
+    setInterval(() => {
+      let nextIndex = (currentTestimonial + 1) % testimonials.length;
+      showTestimonial(nextIndex);
+    }, 5000);
+    
+    // Back to top button
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+    
+    // Form handling
+    function handleForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const email = document.getElementById('email').value;
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value;
+      const msg = document.getElementById('message').value;
+      const feedback = document.getElementById('form-feedback');
+      
+      if (!name || !phone || !email || !service || !date) {
+        feedback.textContent = "Please fill in all required fields.";
+        feedback.style.color = "red";
+        return false;
+      }
+      
+      // In a real implementation, you would send this data to a server
+      // For now, we'll just show a success message
+      feedback.textContent = `Thank you ${name}! We've received your booking request for ${service} on ${date}. We'll confirm your appointment soon via WhatsApp or email.`;
+      feedback.style.color = "green";
+      
+      // Reset form
+      e.target.reset();
+      
+      return false;
+    }
+    
+    // Set minimum date to today
+    const dateInput = document.getElementById('date');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+    
+    // Active navigation highlighting
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const sections = document.querySelectorAll('section');
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        
+        if (scrollY >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+      
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').substring(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
